@@ -8,7 +8,7 @@
 |---|---|---|
 | [design-principles](design-principles/) | 依專案的 `docs/PRINCIPLES.md` 替我做取捨，不必每次都問 | 設計、選型、比較方案、需求互相衝突 |
 | [project-goals](project-goals/) | 依專案的 `docs/GOALS.md` 判斷方向對不對、算不算做完 | 訂範圍、排優先順序、回報進度 |
-| [empirical-research](empirical-research/) | 先查證、做小型實測，再建議採用、放棄或再查 | 評估新工具、新需求、新想法 |
+| [empirical-research](empirical-research/) | 先查證，必要時才實測，再建議採用、放棄或再查 | 評估新工具、新需求、新想法 |
 | [ketchup](ketchup/) | 用白話說明你上次發話後發生了什麼、哪些事在等你決定 | 自己輸入 `/ketchup` |
 | [bro](bro/) | 把上一則回覆用白話、更短地重講一次 | 自己輸入 `/bro` |
 | [correct](correct/) | 找出代理在這個專案一再犯的錯，改成犯不了 | 自己輸入 `/correct` |
