@@ -9,8 +9,11 @@
 | [design-principles](design-principles/) | 依專案的 `docs/PRINCIPLES.md` 替我做取捨，不必每次都問 | 設計、選型、比較方案、需求互相衝突 |
 | [project-goals](project-goals/) | 依專案的 `docs/GOALS.md` 判斷方向對不對、算不算做完 | 訂範圍、排優先順序、回報進度 |
 | [empirical-research](empirical-research/) | 先查證、做小型實測，再建議採用、放棄或再查 | 評估新工具、新需求、新想法 |
+| [ketchup](ketchup/) | 用白話說明你上次發話後發生了什麼、哪些事在等你決定 | 自己輸入 `/ketchup` |
+| [correct](correct/) | 找出代理在這個專案一再犯的錯，改成犯不了 | 自己輸入 `/correct` |
+| [create-verification-skill](create-verification-skill/) | 替專案做一個驗收技能：啟動程式、像使用者一樣操作、留下證據 | 自己輸入 `/create-verification-skill` |
 
-三個一起用：`empirical-research` 找證據，再對照另外兩個的原則和目標。
+前三個一起用：`empirical-research` 找證據，再對照另外兩個的原則和目標。
 
 ## 出處
 
@@ -19,8 +22,13 @@
 | design-principles | 否 | 自寫，之後[改過](design-principles/README.md) |
 | project-goals | 否 | 自寫，之後[改過](project-goals/README.md) |
 | empirical-research | 否 | 自寫，之後[改過](empirical-research/README.md) |
+| correct | **是** | [pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/correct)，一字未改 |
+| ketchup | 大部分 | pstack 原文，[改了 3 處](ketchup/README.md) |
+| create-verification-skill | 大部分 | pstack 原文，[改了路徑和結尾](create-verification-skill/README.md) |
 
-目前沒有原文照搬的技能。內文都是 Claude 依我的需求用中文寫的，參考了這些來源：
+後三個來自 Poteto 的 pstack（MIT，Copyright (c) 2026 Lauren Tan），取自 2026-12-29 的 `af458a9`，各資料夾附有授權檔。2026-12-31 加入試用。
+
+前三個的內文是 Claude 依我的需求用中文寫的，參考了這些來源：
 
 - **[Poteto 的貼文](https://x.com/poteto/status/2137630422595231887)**：「只需要設計原則、專案目標、實證研究三個技能」的分法。貼文只有概念，沒有附技能原文。
 - **[Poteto 的 pstack](https://github.com/cursor/plugins/tree/main/pstack)**：檢查與驗證的做法。
