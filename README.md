@@ -10,6 +10,7 @@
 | [project-goals](project-goals/) | 依專案的 `docs/GOALS.md` 判斷方向對不對、算不算做完 | 訂範圍、排優先順序、回報進度 |
 | [empirical-research](empirical-research/) | 先查證、做小型實測，再建議採用、放棄或再查 | 評估新工具、新需求、新想法 |
 | [ketchup](ketchup/) | 用白話說明你上次發話後發生了什麼、哪些事在等你決定 | 自己輸入 `/ketchup` |
+| [bro](bro/) | 把上一則回覆用白話、更短地重講一次 | 自己輸入 `/bro` |
 | [correct](correct/) | 找出代理在這個專案一再犯的錯，改成犯不了 | 自己輸入 `/correct` |
 | [create-verification-skill](create-verification-skill/) | 替專案做一個驗收技能：啟動程式、像使用者一樣操作、留下證據 | 自己輸入 `/create-verification-skill` |
 
@@ -22,11 +23,12 @@
 | design-principles | 否 | 自寫，之後[改過](design-principles/README.md) |
 | project-goals | 否 | 自寫，之後[改過](project-goals/README.md) |
 | empirical-research | 否 | 自寫，之後[改過](empirical-research/README.md) |
+| bro | **是** | [pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/bro)，一字未改 |
 | correct | **是** | [pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/correct)，一字未改 |
 | ketchup | 大部分 | pstack 原文，[改了 3 處](ketchup/README.md) |
 | create-verification-skill | 大部分 | pstack 原文，[改了路徑和結尾](create-verification-skill/README.md) |
 
-後三個來自 Poteto 的 pstack（MIT，Copyright (c) 2026 Lauren Tan），取自 2026-12-29 的 `af458a9`，各資料夾附有授權檔。2026-12-31 加入試用。
+後四個來自 Poteto 的 pstack（MIT，Copyright (c) 2026 Lauren Tan），取自 2026-12-29 的 `af458a9`，各資料夾附有授權檔。2026-12-31 加入試用。
 
 前三個的內文是 Claude 依我的需求用中文寫的，參考了這些來源：
 
