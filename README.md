@@ -13,6 +13,7 @@
 | [bro](bro/) | 把上一則回覆用白話、更短地重講一次 | 自己輸入 `/bro` |
 | [correct](correct/) | 找出代理在這個專案一再犯的錯，改成犯不了 | 自己輸入 `/correct` |
 | [create-verification-skill](create-verification-skill/) | 替專案做一個驗收技能：啟動程式、像使用者一樣操作、留下證據 | 自己輸入 `/create-verification-skill` |
+| [frontend-workflow](frontend-workflow/) | 找設計方法、選技能，用 HTML 和 Orca 標註跟我討論後才動手 | 做網頁、App 畫面、改版 |
 
 前三個一起用：`empirical-research` 找證據，再對照另外兩個的原則和目標。
 
@@ -23,6 +24,7 @@
 | design-principles | 否 | 自寫，之後[改過](design-principles/README.md) |
 | project-goals | 否 | 自寫，之後[改過](project-goals/README.md) |
 | empirical-research | 否 | 自寫，之後[改過](empirical-research/README.md) |
+| frontend-workflow | 否 | [自寫](frontend-workflow/README.md) |
 | bro | **是** | [pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/bro)，一字未改 |
 | correct | **是** | [pstack](https://github.com/cursor/plugins/tree/main/pstack/skills/correct)，一字未改 |
 | ketchup | 大部分 | pstack 原文，[改了 3 處](ketchup/README.md) |
